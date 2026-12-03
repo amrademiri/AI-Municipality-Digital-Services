@@ -1,0 +1,24 @@
+Raw rows: 17 | Clean rows: 15 | Excluded: 2
+Topic accuracy: 13/15 (86.7%)
+Level accuracy: 14/15 (93.3%)
+Tests: 9/11 passed
+
+Synthetic comparison (not live municipal rankings):
+Gostivar: information=2, form=0, online=1, unknown=0
+Tetovo: information=0, form=1, online=2, unknown=0
+Centar: information=1, form=1, online=1, unknown=0
+Ohrid: information=0, form=0, online=3, unknown=0
+Kumanovo: information=1, form=0, online=0, unknown=2
+
+Test details:
+PASS | Duplicate excluded | expected=1 | actual=1
+PASS | Incomplete row excluded | expected=1 | actual=1
+PASS | Unique valid rows | expected=15 | actual=15
+PASS | Tax guidance level | expected=Information | actual=Information
+PASS | Downloadable form level | expected=Form | actual=Form
+PASS | Online transaction level | expected=Online | actual=Online
+PASS | Unclear wording flagged | expected=Unknown | actual=Unknown
+PASS | Tetovo predicted online count | expected=2 | actual=2
+PASS | Count reconciliation | expected=15 | actual=15
+FAIL | Paraphrased tax topic | expected=Tax | actual=Unknown
+FAIL | Paraphrased transaction level | expected=Online | actual=Unknown

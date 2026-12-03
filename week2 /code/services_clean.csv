@@ -1,0 +1,16 @@
+service_id,municipality,service_name,description,topic_ref,level_ref,source_url,verification_status
+S01,Gostivar,Tax guidance,Read tax payment guidance,Tax,Information,https://gostivari.gov.mk,synthetic_unverified
+S02,Gostivar,Issue reporting,Submit online a report about a street issue,Reporting,Online,https://gostivari.gov.mk,synthetic_unverified
+S03,Gostivar,GIS map,View the GIS map,Planning,Information,https://gostivari.gov.mk,synthetic_unverified
+S04,Tetovo,e-Report,Submit online a complaint,Reporting,Online,https://tetova.gov.mk,synthetic_unverified
+S05,Tetovo,e-Tax,Pay online a municipal tax,Tax,Online,https://tetova.gov.mk,synthetic_unverified
+S06,Tetovo,Application form,Download a PDF certificate form,Administration,Form,https://tetova.gov.mk,synthetic_unverified
+S07,Centar,GIS map,View the urban map,Planning,Information,https://centar.gov.mk/en/node/2697,synthetic_unverified
+S08,Centar,Urban extract,Download an urban plan request form,Planning,Form,https://centar.gov.mk/en/node/2697,synthetic_unverified
+S09,Centar,Certificate request,Submit online a certificate request,Administration,Online,https://centar.gov.mk/en/node/2697,synthetic_unverified
+S10,Ohrid,E-payment,Pay online municipal fees,Tax,Online,https://edanoci.ohrid.gov.mk,synthetic_unverified
+S11,Ohrid,Public forum,Post online in a public forum,Participation,Online,https://edanoci.ohrid.gov.mk,synthetic_unverified
+S12,Ohrid,Volunteer registration,Register online as a volunteer,Participation,Online,https://edanoci.ohrid.gov.mk,synthetic_unverified
+S13,Kumanovo,E-payment,Settle property levy electronically,Tax,Online,https://enaplata.kumanovo.gov.mk,synthetic_unverified
+S14,Kumanovo,Public forum,Read a public forum,Participation,Information,https://enaplata.kumanovo.gov.mk,synthetic_unverified
+S15,Kumanovo,Volunteer registration,Access the volunteer portal,Participation,Unknown,https://enaplata.kumanovo.gov.mk,synthetic_unverified
