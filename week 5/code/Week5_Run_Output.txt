@@ -1,0 +1,15 @@
+Week 5: paired synthetic experiment
+36 distinct test cases; 108 predictions; exact train/test overlap: 0
+Scope | Method | Topic | Level | Both
+All | keyword_baseline | 15/36 | 16/36 | 13/36
+All | original_ai | 16/36 | 18/36 | 15/36
+All | multilingual_ai | 30/36 | 33/36 | 29/36
+English | keyword_baseline | 11/12 | 10/12 | 9/12
+English | original_ai | 12/12 | 11/12 | 11/12
+English | multilingual_ai | 11/12 | 11/12 | 10/12
+Albanian | keyword_baseline | 2/12 | 3/12 | 2/12
+Albanian | original_ai | 2/12 | 4/12 | 2/12
+Albanian | multilingual_ai | 9/12 | 11/12 | 9/12
+Macedonian | keyword_baseline | 2/12 | 3/12 | 2/12
+Macedonian | original_ai | 2/12 | 3/12 | 2/12
+Macedonian | multilingual_ai | 10/12 | 11/12 | 10/12

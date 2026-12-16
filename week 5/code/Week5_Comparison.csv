@@ -1,0 +1,13 @@
+scope,method,n,topic_correct,level_correct,joint_correct,topic_accuracy,level_accuracy,joint_accuracy,topic_macro_f1,level_macro_f1
+All,keyword_baseline,36,15,16,13,0.416667,0.444444,0.361111,0.434193,0.46875
+All,original_ai,36,16,18,15,0.444444,0.5,0.416667,0.479167,0.508083
+All,multilingual_ai,36,30,33,29,0.833333,0.916667,0.805556,0.827439,0.899064
+English,keyword_baseline,12,11,10,9,0.916667,0.833333,0.75,0.911111,0.833333
+English,original_ai,12,12,11,11,1.0,0.916667,0.916667,1.0,0.914286
+English,multilingual_ai,12,11,11,10,0.916667,0.916667,0.833333,0.911111,0.914286
+Albanian,keyword_baseline,12,2,3,2,0.166667,0.25,0.166667,0.047619,0.201923
+Albanian,original_ai,12,2,4,2,0.166667,0.333333,0.166667,0.047619,0.308333
+Albanian,multilingual_ai,12,9,11,9,0.75,0.916667,0.75,0.738889,0.880952
+Macedonian,keyword_baseline,12,2,3,2,0.166667,0.25,0.166667,0.047619,0.201923
+Macedonian,original_ai,12,2,3,2,0.166667,0.25,0.166667,0.047619,0.201923
+Macedonian,multilingual_ai,12,10,11,10,0.833333,0.916667,0.833333,0.822222,0.888889
