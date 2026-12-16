@@ -1,0 +1,236 @@
+{
+  "topic_correct": 15,
+  "level_correct": 15,
+  "joint_correct": 15,
+  "valid_total": 15,
+  "validation_pass": 7,
+  "validation_total": 7,
+  "comparison": {
+    "Gostivar": {
+      "Information": 1,
+      "Form": 1,
+      "Online": 1,
+      "Unknown": 0
+    },
+    "Tetovo": {
+      "Information": 0,
+      "Form": 1,
+      "Online": 2,
+      "Unknown": 0
+    },
+    "Centar": {
+      "Information": 1,
+      "Form": 1,
+      "Online": 1,
+      "Unknown": 0
+    },
+    "Ohrid": {
+      "Information": 1,
+      "Form": 0,
+      "Online": 2,
+      "Unknown": 0
+    },
+    "Kumanovo": {
+      "Information": 1,
+      "Form": 1,
+      "Online": 1,
+      "Unknown": 0
+    }
+  },
+  "valid_cases": [
+    {
+      "case": "Tax guidance",
+      "municipality": "Gostivar",
+      "input": "Read guidance about municipal tax rates",
+      "expected_topic": "Tax",
+      "actual_topic": "Tax",
+      "expected_level": "Information",
+      "actual_level": "Information",
+      "pass": true
+    },
+    {
+      "case": "Certificate request",
+      "municipality": "Gostivar",
+      "input": "Download a municipal certificate application form",
+      "expected_topic": "Administration",
+      "actual_topic": "Administration",
+      "expected_level": "Form",
+      "actual_level": "Form",
+      "pass": true
+    },
+    {
+      "case": "Streetlight reporting",
+      "municipality": "Gostivar",
+      "input": "Submit a broken streetlight complaint online",
+      "expected_topic": "Reporting",
+      "actual_topic": "Reporting",
+      "expected_level": "Online",
+      "actual_level": "Online",
+      "pass": true
+    },
+    {
+      "case": "e-Report",
+      "municipality": "Tetovo",
+      "input": "Send an incident report through the online portal",
+      "expected_topic": "Reporting",
+      "actual_topic": "Reporting",
+      "expected_level": "Online",
+      "actual_level": "Online",
+      "pass": true
+    },
+    {
+      "case": "e-Tax",
+      "municipality": "Tetovo",
+      "input": "Pay municipal tax bills online",
+      "expected_topic": "Tax",
+      "actual_topic": "Tax",
+      "expected_level": "Online",
+      "actual_level": "Online",
+      "pass": true
+    },
+    {
+      "case": "Building permit form",
+      "municipality": "Tetovo",
+      "input": "Download a construction permit request form",
+      "expected_topic": "Planning",
+      "actual_topic": "Planning",
+      "expected_level": "Form",
+      "actual_level": "Form",
+      "pass": true
+    },
+    {
+      "case": "Urban extract",
+      "municipality": "Centar",
+      "input": "Download an urban plan extract form",
+      "expected_topic": "Planning",
+      "actual_topic": "Planning",
+      "expected_level": "Form",
+      "actual_level": "Form",
+      "pass": true
+    },
+    {
+      "case": "GIS information",
+      "municipality": "Centar",
+      "input": "View GIS maps and zoning information",
+      "expected_topic": "Planning",
+      "actual_topic": "Planning",
+      "expected_level": "Information",
+      "actual_level": "Information",
+      "pass": true
+    },
+    {
+      "case": "Public consultation",
+      "municipality": "Centar",
+      "input": "Send suggestions to a public consultation online",
+      "expected_topic": "Participation",
+      "actual_topic": "Participation",
+      "expected_level": "Online",
+      "actual_level": "Online",
+      "pass": true
+    },
+    {
+      "case": "Tax portal",
+      "municipality": "Ohrid",
+      "input": "Settle a local tax invoice electronically",
+      "expected_topic": "Tax",
+      "actual_topic": "Tax",
+      "expected_level": "Online",
+      "actual_level": "Online",
+      "pass": true
+    },
+    {
+      "case": "Office information",
+      "municipality": "Ohrid",
+      "input": "Read administrative procedure details and office hours",
+      "expected_topic": "Administration",
+      "actual_topic": "Administration",
+      "expected_level": "Information",
+      "actual_level": "Information",
+      "pass": true
+    },
+    {
+      "case": "Volunteer registration",
+      "municipality": "Ohrid",
+      "input": "Register for a volunteer program electronically",
+      "expected_topic": "Participation",
+      "actual_topic": "Participation",
+      "expected_level": "Online",
+      "actual_level": "Online",
+      "pass": true
+    },
+    {
+      "case": "E-payment",
+      "municipality": "Kumanovo",
+      "input": "Settle property levy electronically",
+      "expected_topic": "Tax",
+      "actual_topic": "Tax",
+      "expected_level": "Online",
+      "actual_level": "Online",
+      "pass": true
+    },
+    {
+      "case": "Fees information",
+      "municipality": "Kumanovo",
+      "input": "View information about municipal fees",
+      "expected_topic": "Tax",
+      "actual_topic": "Tax",
+      "expected_level": "Information",
+      "actual_level": "Information",
+      "pass": true
+    },
+    {
+      "case": "Complaint form",
+      "municipality": "Kumanovo",
+      "input": "Download a citizen complaint form for offline completion",
+      "expected_topic": "Reporting",
+      "actual_topic": "Reporting",
+      "expected_level": "Form",
+      "actual_level": "Form",
+      "pass": true
+    }
+  ],
+  "validation_cases": [
+    {
+      "case": "Unsupported municipality",
+      "expected": "Select one",
+      "actual": "Select one of the five municipalities.",
+      "pass": true
+    },
+    {
+      "case": "Missing description",
+      "expected": "required",
+      "actual": "Service name and description are required.",
+      "pass": true
+    },
+    {
+      "case": "Missing name",
+      "expected": "required",
+      "actual": "Service name and description are required.",
+      "pass": true
+    },
+    {
+      "case": "Numeric text",
+      "expected": "letters",
+      "actual": "Description must contain letters.",
+      "pass": true
+    },
+    {
+      "case": "Overlong description",
+      "expected": "max 500",
+      "actual": "Name max 120; description max 500 characters.",
+      "pass": true
+    },
+    {
+      "case": "Non-text input",
+      "expected": "must be text",
+      "actual": "Input must be text.",
+      "pass": true
+    },
+    {
+      "case": "Unseen vocabulary",
+      "expected": "Unknown / Unknown",
+      "actual": "Unknown / Unknown",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+PASS: browser loads batch with 5 municipalities; valid input returns Tax / Online; empty description displays validation error. Browser direct URL navigation blocked in this environment; test harness used page.set_content and bridged fetch calls to the real local HTTP server.

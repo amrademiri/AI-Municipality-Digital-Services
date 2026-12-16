@@ -1,0 +1,16 @@
+case,municipality,input,expected_topic,actual_topic,expected_level,actual_level,pass
+Tax guidance,Gostivar,Read guidance about municipal tax rates,Tax,Tax,Information,Information,True
+Certificate request,Gostivar,Download a municipal certificate application form,Administration,Administration,Form,Form,True
+Streetlight reporting,Gostivar,Submit a broken streetlight complaint online,Reporting,Reporting,Online,Online,True
+e-Report,Tetovo,Send an incident report through the online portal,Reporting,Reporting,Online,Online,True
+e-Tax,Tetovo,Pay municipal tax bills online,Tax,Tax,Online,Online,True
+Building permit form,Tetovo,Download a construction permit request form,Planning,Planning,Form,Form,True
+Urban extract,Centar,Download an urban plan extract form,Planning,Planning,Form,Form,True
+GIS information,Centar,View GIS maps and zoning information,Planning,Planning,Information,Information,True
+Public consultation,Centar,Send suggestions to a public consultation online,Participation,Participation,Online,Online,True
+Tax portal,Ohrid,Settle a local tax invoice electronically,Tax,Tax,Online,Online,True
+Office information,Ohrid,Read administrative procedure details and office hours,Administration,Administration,Information,Information,True
+Volunteer registration,Ohrid,Register for a volunteer program electronically,Participation,Participation,Online,Online,True
+E-payment,Kumanovo,Settle property levy electronically,Tax,Tax,Online,Online,True
+Fees information,Kumanovo,View information about municipal fees,Tax,Tax,Information,Information,True
+Complaint form,Kumanovo,Download a citizen complaint form for offline completion,Reporting,Reporting,Form,Form,True
