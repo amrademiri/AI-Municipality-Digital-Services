@@ -1,0 +1,11 @@
+case,expected,actual,passed
+Normal count,15,15,True
+Expected online totals,"[1, 2, 1, 2, 1]","[1, 2, 1, 2, 1]",True
+Duplicate excluded,1,1,True
+Duplicate does not change totals,"[{'municipality': 'Gostivar', 'Information': 1, 'Form': 1, 'Online': 1, 'Unknown': 0, 'total': 3, 'online_share': 33.3}, {'municipality': 'Tetovo', 'Information': 0, 'Form': 1, 'Online': 2, 'Unknown': 0, 'total': 3, 'online_share': 66.7}, {'municipality': 'Centar', 'Information': 1, 'Form': 1, 'Online': 1, 'Unknown': 0, 'total': 3, 'online_share': 33.3}, {'municipality': 'Ohrid', 'Information': 1, 'Form': 0, 'Online': 2, 'Unknown': 0, 'total': 3, 'online_share': 66.7}, {'municipality': 'Kumanovo', 'Information': 1, 'Form': 1, 'Online': 1, 'Unknown': 0, 'total': 3, 'online_share': 33.3}]","[{'municipality': 'Gostivar', 'Information': 1, 'Form': 1, 'Online': 1, 'Unknown': 0, 'total': 3, 'online_share': 33.3}, {'municipality': 'Tetovo', 'Information': 0, 'Form': 1, 'Online': 2, 'Unknown': 0, 'total': 3, 'online_share': 66.7}, {'municipality': 'Centar', 'Information': 1, 'Form': 1, 'Online': 1, 'Unknown': 0, 'total': 3, 'online_share': 33.3}, {'municipality': 'Ohrid', 'Information': 1, 'Form': 0, 'Online': 2, 'Unknown': 0, 'total': 3, 'online_share': 66.7}, {'municipality': 'Kumanovo', 'Information': 1, 'Form': 1, 'Online': 1, 'Unknown': 0, 'total': 3, 'online_share': 33.3}]",True
+Empty batch share,,,True
+Blank description rejected,1,1,True
+Unknown vocabulary review,Unknown label: review,Unknown label: review,True
+All synthetic flagged,15,15,True
+Max 500 characters accepted,1,1,True
+501 characters rejected,1,1,True

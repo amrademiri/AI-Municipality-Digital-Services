@@ -1,0 +1,6 @@
+municipality,url,observation,status,ownership
+Gostivar,https://gostivari.gov.mk/,Lists online issue reporting and external e-permit links,Page reviewed; transactions not tested,Municipal page; external permit platform
+Tetovo,https://old.tetova.gov.mk/,Legacy official page links Eko Raport and e-building permits,Page reviewed; destination not tested,External permit platform; Eko Raport ownership pending
+Centar,https://www.centar.gov.mk/za-gragjanite/uslugi/e-uslugi,Lists e-permits and e-urbanism external links,Page reviewed; transactions not tested,External platforms
+Ohrid,https://ohrid.gov.mk/,Search index mentions administrative forms; direct page timed out,Unverified; retry required,Pending
+Kumanovo,https://enaplata.kumanovo.gov.mk/,Shared platform advertises e-payment and volunteer registration,Page reviewed; transactions not tested,Shared municipal platform

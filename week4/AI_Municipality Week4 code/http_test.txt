@@ -1,0 +1,3 @@
+PASS GET /api/report: 5 municipalities, 15 records
+PASS GET /: report section and endpoint reference present
+Browser visual rendering not tested.

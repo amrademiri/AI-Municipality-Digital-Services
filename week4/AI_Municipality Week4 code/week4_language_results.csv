@@ -1,0 +1,5 @@
+language,description,expected,actual,passed
+Albanian,Paguaj tatimin e pronës në internet,Tax/Online,Unknown/Unknown,False
+Albanian,Shkarko formularin për ankesë,Reporting/Form,Unknown/Unknown,False
+Macedonian,Прочитај информации за урбанистички план,Planning/Information,Unknown/Unknown,False
+Macedonian,Плати данок на имот електронски,Tax/Online,Unknown/Unknown,False

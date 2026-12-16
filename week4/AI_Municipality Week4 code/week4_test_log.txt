@@ -1,0 +1,91 @@
+{
+  "metrics": {
+    "topic": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "level": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  },
+  "passed": 10,
+  "total": 10,
+  "probe": [
+    {
+      "language": "Albanian",
+      "description": "Paguaj tatimin e pronës në internet",
+      "expected": "Tax/Online",
+      "actual": "Unknown/Unknown",
+      "passed": false
+    },
+    {
+      "language": "Albanian",
+      "description": "Shkarko formularin për ankesë",
+      "expected": "Reporting/Form",
+      "actual": "Unknown/Unknown",
+      "passed": false
+    },
+    {
+      "language": "Macedonian",
+      "description": "Прочитај информации за урбанистички план",
+      "expected": "Planning/Information",
+      "actual": "Unknown/Unknown",
+      "passed": false
+    },
+    {
+      "language": "Macedonian",
+      "description": "Плати данок на имот електронски",
+      "expected": "Tax/Online",
+      "actual": "Unknown/Unknown",
+      "passed": false
+    }
+  ],
+  "summary": [
+    {
+      "municipality": "Gostivar",
+      "Information": 1,
+      "Form": 1,
+      "Online": 1,
+      "Unknown": 0,
+      "total": 3,
+      "online_share": 33.3
+    },
+    {
+      "municipality": "Tetovo",
+      "Information": 0,
+      "Form": 1,
+      "Online": 2,
+      "Unknown": 0,
+      "total": 3,
+      "online_share": 66.7
+    },
+    {
+      "municipality": "Centar",
+      "Information": 1,
+      "Form": 1,
+      "Online": 1,
+      "Unknown": 0,
+      "total": 3,
+      "online_share": 33.3
+    },
+    {
+      "municipality": "Ohrid",
+      "Information": 1,
+      "Form": 0,
+      "Online": 2,
+      "Unknown": 0,
+      "total": 3,
+      "online_share": 66.7
+    },
+    {
+      "municipality": "Kumanovo",
+      "Information": 1,
+      "Form": 1,
+      "Online": 1,
+      "Unknown": 0,
+      "total": 3,
+      "online_share": 33.3
+    }
+  ]
+}

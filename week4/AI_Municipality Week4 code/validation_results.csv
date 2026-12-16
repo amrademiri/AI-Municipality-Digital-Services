@@ -1,0 +1,8 @@
+case,expected,actual,pass
+Unsupported municipality,Select one,Select one of the five municipalities.,True
+Missing description,required,Service name and description are required.,True
+Missing name,required,Service name and description are required.,True
+Numeric text,letters,Description must contain letters.,True
+Overlong description,max 500,Name max 120; description max 500 characters.,True
+Non-text input,must be text,Input must be text.,True
+Unseen vocabulary,Unknown / Unknown,Unknown / Unknown,True

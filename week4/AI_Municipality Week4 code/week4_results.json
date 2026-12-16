@@ -1,0 +1,412 @@
+{
+  "metrics": {
+    "topic": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "level": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  },
+  "report": {
+    "summary": [
+      {
+        "municipality": "Gostivar",
+        "Information": 1,
+        "Form": 1,
+        "Online": 1,
+        "Unknown": 0,
+        "total": 3,
+        "online_share": 33.3
+      },
+      {
+        "municipality": "Tetovo",
+        "Information": 0,
+        "Form": 1,
+        "Online": 2,
+        "Unknown": 0,
+        "total": 3,
+        "online_share": 66.7
+      },
+      {
+        "municipality": "Centar",
+        "Information": 1,
+        "Form": 1,
+        "Online": 1,
+        "Unknown": 0,
+        "total": 3,
+        "online_share": 33.3
+      },
+      {
+        "municipality": "Ohrid",
+        "Information": 1,
+        "Form": 0,
+        "Online": 2,
+        "Unknown": 0,
+        "total": 3,
+        "online_share": 66.7
+      },
+      {
+        "municipality": "Kumanovo",
+        "Information": 1,
+        "Form": 1,
+        "Online": 1,
+        "Unknown": 0,
+        "total": 3,
+        "online_share": 33.3
+      }
+    ],
+    "duplicates": 0,
+    "rejected": [],
+    "details": [
+      {
+        "municipality": "Gostivar",
+        "service_name": "Tax guidance",
+        "topic": "Tax",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.396,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Gostivar",
+        "service_name": "Certificate request",
+        "topic": "Administration",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.556,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Gostivar",
+        "service_name": "Streetlight reporting",
+        "topic": "Reporting",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.472,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Tetovo",
+        "service_name": "e-Report",
+        "topic": "Reporting",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.549,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Tetovo",
+        "service_name": "e-Tax",
+        "topic": "Tax",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.526,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Tetovo",
+        "service_name": "Building permit form",
+        "topic": "Planning",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.626,
+        "review_required": true,
+        "alert": "Verify against official source"
+      },
+      {
+        "municipality": "Centar",
+        "service_name": "Urban extract",
+        "topic": "Planning",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.737,
+        "review_required": true,
+        "alert": "Verify against official source"
+      },
+      {
+        "municipality": "Centar",
+        "service_name": "GIS information",
+        "topic": "Planning",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.684,
+        "review_required": true,
+        "alert": "Verify against official source"
+      },
+      {
+        "municipality": "Centar",
+        "service_name": "Public consultation",
+        "topic": "Participation",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.459,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Ohrid",
+        "service_name": "Tax portal",
+        "topic": "Tax",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.659,
+        "review_required": true,
+        "alert": "Verify against official source"
+      },
+      {
+        "municipality": "Ohrid",
+        "service_name": "Office information",
+        "topic": "Administration",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.555,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Ohrid",
+        "service_name": "Volunteer registration",
+        "topic": "Participation",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.513,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Kumanovo",
+        "service_name": "E-payment",
+        "topic": "Tax",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.609,
+        "review_required": true,
+        "alert": "Verify against official source"
+      },
+      {
+        "municipality": "Kumanovo",
+        "service_name": "Fees information",
+        "topic": "Tax",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.268,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Kumanovo",
+        "service_name": "Complaint form",
+        "topic": "Reporting",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.295,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      }
+    ],
+    "scope": "Synthetic sample only; not a municipal ranking."
+  },
+  "checks": [
+    {
+      "case": "Normal count",
+      "expected": 15,
+      "actual": 15,
+      "passed": true
+    },
+    {
+      "case": "Expected online totals",
+      "expected": [
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "actual": [
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "Duplicate excluded",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "case": "Duplicate does not change totals",
+      "expected": [
+        {
+          "municipality": "Gostivar",
+          "Information": 1,
+          "Form": 1,
+          "Online": 1,
+          "Unknown": 0,
+          "total": 3,
+          "online_share": 33.3
+        },
+        {
+          "municipality": "Tetovo",
+          "Information": 0,
+          "Form": 1,
+          "Online": 2,
+          "Unknown": 0,
+          "total": 3,
+          "online_share": 66.7
+        },
+        {
+          "municipality": "Centar",
+          "Information": 1,
+          "Form": 1,
+          "Online": 1,
+          "Unknown": 0,
+          "total": 3,
+          "online_share": 33.3
+        },
+        {
+          "municipality": "Ohrid",
+          "Information": 1,
+          "Form": 0,
+          "Online": 2,
+          "Unknown": 0,
+          "total": 3,
+          "online_share": 66.7
+        },
+        {
+          "municipality": "Kumanovo",
+          "Information": 1,
+          "Form": 1,
+          "Online": 1,
+          "Unknown": 0,
+          "total": 3,
+          "online_share": 33.3
+        }
+      ],
+      "actual": [
+        {
+          "municipality": "Gostivar",
+          "Information": 1,
+          "Form": 1,
+          "Online": 1,
+          "Unknown": 0,
+          "total": 3,
+          "online_share": 33.3
+        },
+        {
+          "municipality": "Tetovo",
+          "Information": 0,
+          "Form": 1,
+          "Online": 2,
+          "Unknown": 0,
+          "total": 3,
+          "online_share": 66.7
+        },
+        {
+          "municipality": "Centar",
+          "Information": 1,
+          "Form": 1,
+          "Online": 1,
+          "Unknown": 0,
+          "total": 3,
+          "online_share": 33.3
+        },
+        {
+          "municipality": "Ohrid",
+          "Information": 1,
+          "Form": 0,
+          "Online": 2,
+          "Unknown": 0,
+          "total": 3,
+          "online_share": 66.7
+        },
+        {
+          "municipality": "Kumanovo",
+          "Information": 1,
+          "Form": 1,
+          "Online": 1,
+          "Unknown": 0,
+          "total": 3,
+          "online_share": 33.3
+        }
+      ],
+      "passed": true
+    },
+    {
+      "case": "Empty batch share",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "case": "Blank description rejected",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "case": "Unknown vocabulary review",
+      "expected": "Unknown label: review",
+      "actual": "Unknown label: review",
+      "passed": true
+    },
+    {
+      "case": "All synthetic flagged",
+      "expected": 15,
+      "actual": 15,
+      "passed": true
+    },
+    {
+      "case": "Max 500 characters accepted",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    },
+    {
+      "case": "501 characters rejected",
+      "expected": 1,
+      "actual": 1,
+      "passed": true
+    }
+  ],
+  "language_probe": [
+    {
+      "language": "Albanian",
+      "description": "Paguaj tatimin e pronës në internet",
+      "expected": "Tax/Online",
+      "actual": "Unknown/Unknown",
+      "passed": false
+    },
+    {
+      "language": "Albanian",
+      "description": "Shkarko formularin për ankesë",
+      "expected": "Reporting/Form",
+      "actual": "Unknown/Unknown",
+      "passed": false
+    },
+    {
+      "language": "Macedonian",
+      "description": "Прочитај информации за урбанистички план",
+      "expected": "Planning/Information",
+      "actual": "Unknown/Unknown",
+      "passed": false
+    },
+    {
+      "language": "Macedonian",
+      "description": "Плати данок на имот електронски",
+      "expected": "Tax/Online",
+      "actual": "Unknown/Unknown",
+      "passed": false
+    }
+  ]
+}
