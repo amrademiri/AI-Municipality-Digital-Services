@@ -1,0 +1,6 @@
+Actual browser UI via intercepted requests to a running local HTTP server; not a recording from student Mac.
+Catalogue 10 rows, demo 5 municipalities, KPI panel: PASS
+Valid English classification: PASS
+Blank description validation: PASS
+Albanian regression example: PASS
+No uncaught browser JavaScript exceptions during checks: PASS

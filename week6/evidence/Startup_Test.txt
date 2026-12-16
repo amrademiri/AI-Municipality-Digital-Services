@@ -1,0 +1,1 @@
+Standalone python app.py launched from a different working directory using an alternate port. Catalogue: 10 entries; report: 36 accepted records. PASS. Tested in Linux container, not on macOS.

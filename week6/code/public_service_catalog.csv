@@ -1,0 +1,11 @@
+municipality,service_name,description,source_url,evidence,reference_topic,review_date,transaction_status
+Gostivar,Paraqit 24/7,The municipal page offers a web form for reporting a problem.,https://gostivari.gov.mk/042/paraqit-24-7,Web form observed; no submission,Reporting,2026-12-03,not_tested
+Gostivar,Newborn support application,The municipal home page links a form for newborn financial support.,https://gostivari.gov.mk/042/,Link and description observed,Administration,2026-12-03,not_tested
+Tetovo,e-Report,The municipal e-services menu links an electronic reporting portal.,https://tetovo.gov.mk/,Link observed; destination not tested,Reporting,2026-12-03,not_tested
+Tetovo,e-Tax,The municipal e-services menu links an electronic tax service.,https://tetovo.gov.mk/,Link observed; destination not tested,Tax,2026-12-03,not_tested
+Centar,E-permits,The municipal e-services page links a shared construction permit platform.,https://www.centar.gov.mk/za-gragjanite/uslugi/e-uslugi,Shared platform link observed,Planning,2026-12-03,not_tested
+Centar,E-urbanism,The municipal e-services page links a shared urban planning platform.,https://www.centar.gov.mk/za-gragjanite/uslugi/e-uslugi,Shared platform link observed,Planning,2026-12-03,not_tested
+Ohrid,Tax information,The municipal home page provides information about outstanding property tax obligations.,https://ohrid.gov.mk/,Information text observed,Tax,2026-12-03,not_tested
+Ohrid,Administrative forms,The municipal home page describes a section for administrative procedure forms.,https://ohrid.gov.mk/,Section description observed; files not tested,Administration,2026-12-03,not_tested
+Kumanovo,Taxes and fees e-payment,The municipal e-services menu lists electronic payment for taxes and fees.,https://kumanovo.gov.mk/,Link observed; payment not tested,Tax,2026-12-03,not_tested
+Kumanovo,Lighting fault reporting,The municipal home page links a service for reporting lighting faults.,https://kumanovo.gov.mk/,Link observed; submission not tested,Reporting,2026-12-03,not_tested

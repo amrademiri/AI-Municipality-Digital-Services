@@ -1,0 +1,67 @@
+{
+  "metrics": [
+    {
+      "dataset": "Week 5 regression",
+      "method": "keyword_baseline",
+      "n": 36,
+      "topic_correct": 15,
+      "level_correct": 16,
+      "joint_correct": 13,
+      "topic_macro_f1": 0.4342,
+      "level_macro_f1": 0.4688
+    },
+    {
+      "dataset": "Week 5 regression",
+      "method": "original_ai",
+      "n": 36,
+      "topic_correct": 16,
+      "level_correct": 18,
+      "joint_correct": 15,
+      "topic_macro_f1": 0.4792,
+      "level_macro_f1": 0.5081
+    },
+    {
+      "dataset": "Week 5 regression",
+      "method": "final_ai",
+      "n": 36,
+      "topic_correct": 30,
+      "level_correct": 33,
+      "joint_correct": 29,
+      "topic_macro_f1": 0.8274,
+      "level_macro_f1": 0.8991
+    },
+    {
+      "dataset": "Week 6 new",
+      "method": "keyword_baseline",
+      "n": 12,
+      "topic_correct": 3,
+      "level_correct": 3,
+      "joint_correct": 2,
+      "topic_macro_f1": 0.2278,
+      "level_macro_f1": 0.2705
+    },
+    {
+      "dataset": "Week 6 new",
+      "method": "original_ai",
+      "n": 12,
+      "topic_correct": 4,
+      "level_correct": 5,
+      "joint_correct": 4,
+      "topic_macro_f1": 0.2815,
+      "level_macro_f1": 0.4472
+    },
+    {
+      "dataset": "Week 6 new",
+      "method": "final_ai",
+      "n": 12,
+      "topic_correct": 7,
+      "level_correct": 11,
+      "joint_correct": 6,
+      "topic_macro_f1": 0.5063,
+      "level_macro_f1": 0.9365
+    }
+  ],
+  "synthetic_only": true,
+  "python": "3.13.5",
+  "sklearn": "1.8.0"
+}

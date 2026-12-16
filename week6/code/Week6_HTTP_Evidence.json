@@ -1,0 +1,458 @@
+{
+  "valid_response": {
+    "municipality": "Gostivar",
+    "service_name": "Tax",
+    "topic": "Tax",
+    "level": "Online",
+    "verification_status": "synthetic_unverified",
+    "confidence": 0.644,
+    "review_required": true,
+    "alert": "Verify against official source"
+  },
+  "report": {
+    "summary": [
+      {
+        "municipality": "Gostivar",
+        "Information": 1,
+        "Form": 2,
+        "Online": 3,
+        "Unknown": 1,
+        "total": 7,
+        "online_share": 42.9
+      },
+      {
+        "municipality": "Tetovo",
+        "Information": 2,
+        "Form": 2,
+        "Online": 2,
+        "Unknown": 2,
+        "total": 8,
+        "online_share": 25.0
+      },
+      {
+        "municipality": "Centar",
+        "Information": 2,
+        "Form": 2,
+        "Online": 3,
+        "Unknown": 1,
+        "total": 8,
+        "online_share": 37.5
+      },
+      {
+        "municipality": "Ohrid",
+        "Information": 2,
+        "Form": 2,
+        "Online": 3,
+        "Unknown": 0,
+        "total": 7,
+        "online_share": 42.9
+      },
+      {
+        "municipality": "Kumanovo",
+        "Information": 2,
+        "Form": 2,
+        "Online": 2,
+        "Unknown": 0,
+        "total": 6,
+        "online_share": 33.3
+      }
+    ],
+    "duplicates": 0,
+    "rejected": [],
+    "details": [
+      {
+        "municipality": "Gostivar",
+        "service_name": "Synthetic case 01",
+        "topic": "Tax",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.613,
+        "review_required": true,
+        "alert": "Verify against official source"
+      },
+      {
+        "municipality": "Tetovo",
+        "service_name": "Synthetic case 02",
+        "topic": "Tax",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.288,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Centar",
+        "service_name": "Synthetic case 03",
+        "topic": "Reporting",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.35,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Ohrid",
+        "service_name": "Synthetic case 04",
+        "topic": "Planning",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.259,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Kumanovo",
+        "service_name": "Synthetic case 05",
+        "topic": "Planning",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.403,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Gostivar",
+        "service_name": "Synthetic case 06",
+        "topic": "Planning",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.491,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Tetovo",
+        "service_name": "Synthetic case 07",
+        "topic": "Administration",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.591,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Centar",
+        "service_name": "Synthetic case 08",
+        "topic": "Administration",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.443,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Ohrid",
+        "service_name": "Synthetic case 09",
+        "topic": "Participation",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.464,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Kumanovo",
+        "service_name": "Synthetic case 10",
+        "topic": "Participation",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.271,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Gostivar",
+        "service_name": "Synthetic case 11",
+        "topic": "Unknown",
+        "level": "Unknown",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0,
+        "review_required": true,
+        "alert": "Unknown label: review"
+      },
+      {
+        "municipality": "Tetovo",
+        "service_name": "Synthetic case 12",
+        "topic": "Unknown",
+        "level": "Unknown",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0,
+        "review_required": true,
+        "alert": "Unknown label: review"
+      },
+      {
+        "municipality": "Tetovo",
+        "service_name": "Synthetic case 13",
+        "topic": "Reporting",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.353,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Centar",
+        "service_name": "Synthetic case 14",
+        "topic": "Tax",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.27,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Ohrid",
+        "service_name": "Synthetic case 15",
+        "topic": "Reporting",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.542,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Kumanovo",
+        "service_name": "Synthetic case 16",
+        "topic": "Participation",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.211,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Gostivar",
+        "service_name": "Synthetic case 17",
+        "topic": "Planning",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.4,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Tetovo",
+        "service_name": "Synthetic case 18",
+        "topic": "Planning",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.499,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Centar",
+        "service_name": "Synthetic case 19",
+        "topic": "Administration",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.291,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Ohrid",
+        "service_name": "Synthetic case 20",
+        "topic": "Administration",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.385,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Kumanovo",
+        "service_name": "Synthetic case 21",
+        "topic": "Participation",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.402,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Gostivar",
+        "service_name": "Synthetic case 22",
+        "topic": "Participation",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.407,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Tetovo",
+        "service_name": "Synthetic case 23",
+        "topic": "Unknown",
+        "level": "Unknown",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0,
+        "review_required": true,
+        "alert": "Unknown label: review"
+      },
+      {
+        "municipality": "Centar",
+        "service_name": "Synthetic case 24",
+        "topic": "Administration",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.251,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Centar",
+        "service_name": "Synthetic case 25",
+        "topic": "Tax",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.322,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Ohrid",
+        "service_name": "Synthetic case 26",
+        "topic": "Planning",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.263,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Kumanovo",
+        "service_name": "Synthetic case 27",
+        "topic": "Reporting",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.306,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Gostivar",
+        "service_name": "Synthetic case 28",
+        "topic": "Reporting",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.503,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Tetovo",
+        "service_name": "Synthetic case 29",
+        "topic": "Planning",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.42,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Centar",
+        "service_name": "Synthetic case 30",
+        "topic": "Planning",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.473,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Ohrid",
+        "service_name": "Synthetic case 31",
+        "topic": "Administration",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.313,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Kumanovo",
+        "service_name": "Synthetic case 32",
+        "topic": "Administration",
+        "level": "Information",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.455,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Gostivar",
+        "service_name": "Synthetic case 33",
+        "topic": "Participation",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.614,
+        "review_required": true,
+        "alert": "Verify against official source"
+      },
+      {
+        "municipality": "Tetovo",
+        "service_name": "Synthetic case 34",
+        "topic": "Participation",
+        "level": "Form",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.54,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      },
+      {
+        "municipality": "Centar",
+        "service_name": "Synthetic case 35",
+        "topic": "Unknown",
+        "level": "Unknown",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0,
+        "review_required": true,
+        "alert": "Unknown label: review"
+      },
+      {
+        "municipality": "Ohrid",
+        "service_name": "Synthetic case 36",
+        "topic": "Participation",
+        "level": "Online",
+        "verification_status": "synthetic_unverified",
+        "confidence": 0.211,
+        "review_required": true,
+        "alert": "Low model confidence: review"
+      }
+    ],
+    "scope": "Synthetic sample only; not a municipal ranking."
+  },
+  "batch": {
+    "Gostivar": {
+      "Information": 1,
+      "Form": 2,
+      "Online": 3,
+      "Unknown": 1
+    },
+    "Tetovo": {
+      "Information": 2,
+      "Form": 2,
+      "Online": 2,
+      "Unknown": 2
+    },
+    "Centar": {
+      "Information": 2,
+      "Form": 2,
+      "Online": 3,
+      "Unknown": 1
+    },
+    "Ohrid": {
+      "Information": 2,
+      "Form": 2,
+      "Online": 3,
+      "Unknown": 0
+    },
+    "Kumanovo": {
+      "Information": 2,
+      "Form": 2,
+      "Online": 2,
+      "Unknown": 0
+    }
+  }
+}

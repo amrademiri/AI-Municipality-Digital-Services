@@ -1,0 +1,21 @@
+case_id,language,expected,before,after,retest,correction
+T13,Albanian,Tax/Online,Unknown/Online,Reporting/Online,FAIL,Integrate Week 5 multilingual training in live app
+T14,Albanian,Tax/Information,Unknown/Unknown,Tax/Information,PASS,Integrate Week 5 multilingual training in live app
+T15,Albanian,Reporting/Online,Unknown/Unknown,Reporting/Online,PASS,Integrate Week 5 multilingual training in live app
+T16,Albanian,Reporting/Form,Unknown/Form,Participation/Form,FAIL,Integrate Week 5 multilingual training in live app
+T17,Albanian,Planning/Information,Unknown/Unknown,Planning/Information,PASS,Integrate Week 5 multilingual training in live app
+T18,Albanian,Planning/Online,Unknown/Unknown,Planning/Online,PASS,Integrate Week 5 multilingual training in live app
+T19,Albanian,Administration/Form,Unknown/Unknown,Administration/Form,PASS,Integrate Week 5 multilingual training in live app
+T20,Albanian,Administration/Information,Unknown/Unknown,Administration/Information,PASS,Integrate Week 5 multilingual training in live app
+T21,Albanian,Participation/Online,Unknown/Unknown,Participation/Online,PASS,Integrate Week 5 multilingual training in live app
+T22,Albanian,Participation/Form,Unknown/Unknown,Participation/Form,PASS,Integrate Week 5 multilingual training in live app
+T25,Macedonian,Tax/Online,Unknown/Unknown,Tax/Online,PASS,Integrate Week 5 multilingual training in live app
+T26,Macedonian,Tax/Information,Unknown/Unknown,Planning/Information,FAIL,Integrate Week 5 multilingual training in live app
+T27,Macedonian,Reporting/Online,Unknown/Unknown,Reporting/Online,PASS,Integrate Week 5 multilingual training in live app
+T28,Macedonian,Reporting/Form,Unknown/Form,Reporting/Form,PASS,Integrate Week 5 multilingual training in live app
+T29,Macedonian,Planning/Information,Unknown/Unknown,Planning/Information,PASS,Integrate Week 5 multilingual training in live app
+T30,Macedonian,Planning/Online,Unknown/Unknown,Planning/Online,PASS,Integrate Week 5 multilingual training in live app
+T31,Macedonian,Administration/Form,Unknown/Unknown,Administration/Form,PASS,Integrate Week 5 multilingual training in live app
+T32,Macedonian,Administration/Information,Unknown/Unknown,Administration/Information,PASS,Integrate Week 5 multilingual training in live app
+T33,Macedonian,Participation/Online,Unknown/Unknown,Participation/Online,PASS,Integrate Week 5 multilingual training in live app
+T34,Macedonian,Participation/Form,Unknown/Unknown,Participation/Form,PASS,Integrate Week 5 multilingual training in live app

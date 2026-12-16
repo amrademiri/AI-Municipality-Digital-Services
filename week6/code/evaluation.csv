@@ -1,0 +1,16 @@
+municipality,service_name,description,topic_ref,level_ref
+Gostivar,Tax guidance,Read guidance about municipal tax rates,Tax,Information
+Gostivar,Certificate request,Download a municipal certificate application form,Administration,Form
+Gostivar,Streetlight reporting,Submit a broken streetlight complaint online,Reporting,Online
+Tetovo,e-Report,Send an incident report through the online portal,Reporting,Online
+Tetovo,e-Tax,Pay municipal tax bills online,Tax,Online
+Tetovo,Building permit form,Download a construction permit request form,Planning,Form
+Centar,Urban extract,Download an urban plan extract form,Planning,Form
+Centar,GIS information,View GIS maps and zoning information,Planning,Information
+Centar,Public consultation,Send suggestions to a public consultation online,Participation,Online
+Ohrid,Tax portal,Settle a local tax invoice electronically,Tax,Online
+Ohrid,Office information,Read administrative procedure details and office hours,Administration,Information
+Ohrid,Volunteer registration,Register for a volunteer program electronically,Participation,Online
+Kumanovo,E-payment,Settle property levy electronically,Tax,Online
+Kumanovo,Fees information,View information about municipal fees,Tax,Information
+Kumanovo,Complaint form,Download a citizen complaint form for offline completion,Reporting,Form

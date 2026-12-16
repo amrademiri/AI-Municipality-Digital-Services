@@ -1,0 +1,13 @@
+case_id,language,municipality,service_name,description,topic_ref,level_ref,verification_status
+N01,English,Gostivar,Tax payment,Pay municipal property tax online using a debit card,Tax,Online,synthetic_unverified
+N02,English,Tetovo,Planning form,Download the application for a zoning certificate,Planning,Form,synthetic_unverified
+N03,English,Centar,Public input,Read the schedule for public consultation meetings,Participation,Information,synthetic_unverified
+N04,English,Ohrid,Unknown text,quasar nebula xylophone,Unknown,Unknown,synthetic_unverified
+N05,Albanian,Kumanovo,Tatimi,Paguaj tatimin e pronës online me kartelë,Tax,Online,synthetic_unverified
+N06,Albanian,Gostivar,Ankesa,Shkarko formularin për ankesë rreth rrugës së dëmtuar,Reporting,Form,synthetic_unverified
+N07,Albanian,Tetovo,Urbanizmi,Lexo informacionin për planin urbanistik,Planning,Information,synthetic_unverified
+N08,Albanian,Centar,Certifikata,Kërko një certifikatë përmes portalit dhe merr konfirmim,Administration,Online,synthetic_unverified
+N09,Macedonian,Ohrid,Данок,Платете данок на имот преку интернет,Tax,Online,synthetic_unverified
+N10,Macedonian,Kumanovo,Пријава,Преземете формулар за пријава на оштетен тротоар,Reporting,Form,synthetic_unverified
+N11,Macedonian,Gostivar,Урбанизам,Прочитајте информации за урбанистички план,Planning,Information,synthetic_unverified
+N12,Macedonian,Tetovo,Учество,Прочитајте го распоредот за јавна расправа,Participation,Information,synthetic_unverified

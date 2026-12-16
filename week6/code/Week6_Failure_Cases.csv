@@ -1,0 +1,14 @@
+dataset,case_id,language,municipality,service_name,description,topic_ref,level_ref,verification_status,method,predicted_topic,predicted_level,topic_correct,level_correct,joint_correct
+Week 5 regression,T04,English,Ohrid,Synthetic case 04,Download a PDF complaint form for damaged pavements,Reporting,Form,synthetic_unverified,final_ai,Planning,Form,0,1,0
+Week 5 regression,T08,English,Centar,Synthetic case 08,Read the office hours for municipal document requests,Administration,Information,synthetic_unverified,final_ai,Administration,Form,1,0,0
+Week 5 regression,T13,Albanian,Tetovo,Synthetic case 13,Paguani taksat lokale në portal dhe merrni dëftesën,Tax,Online,synthetic_unverified,final_ai,Reporting,Online,0,1,0
+Week 5 regression,T16,Albanian,Kumanovo,Synthetic case 16,Shkarkoni formularin PDF për raportimin e një problemi me ujin,Reporting,Form,synthetic_unverified,final_ai,Participation,Form,0,1,0
+Week 5 regression,T24,Albanian,Centar,Synthetic case 24,Shikoni portalin,Unknown,Unknown,synthetic_unverified,final_ai,Administration,Information,0,0,0
+Week 5 regression,T26,Macedonian,Ohrid,Synthetic case 26,Прочитајте информации за роковите за данок на имот,Tax,Information,synthetic_unverified,final_ai,Planning,Information,0,1,0
+Week 5 regression,T36,Macedonian,Ohrid,Synthetic case 36,Погледнете портал,Unknown,Unknown,synthetic_unverified,final_ai,Participation,Online,0,0,0
+Week 6 new,N02,English,Tetovo,Planning form,Download the application for a zoning certificate,Planning,Form,synthetic_unverified,final_ai,Administration,Form,0,1,0
+Week 6 new,N06,Albanian,Gostivar,Ankesa,Shkarko formularin për ankesë rreth rrugës së dëmtuar,Reporting,Form,synthetic_unverified,final_ai,Participation,Form,0,1,0
+Week 6 new,N08,Albanian,Centar,Certifikata,Kërko një certifikatë përmes portalit dhe merr konfirmim,Administration,Online,synthetic_unverified,final_ai,Tax,Online,0,1,0
+Week 6 new,N09,Macedonian,Ohrid,Данок,Платете данок на имот преку интернет,Tax,Online,synthetic_unverified,final_ai,Participation,Online,0,1,0
+Week 6 new,N10,Macedonian,Kumanovo,Пријава,Преземете формулар за пријава на оштетен тротоар,Reporting,Form,synthetic_unverified,final_ai,Participation,Form,0,1,0
+Week 6 new,N12,Macedonian,Tetovo,Учество,Прочитајте го распоредот за јавна расправа,Participation,Information,synthetic_unverified,final_ai,Participation,Online,1,0,0

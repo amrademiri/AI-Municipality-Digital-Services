@@ -1,0 +1,8 @@
+FINAL DEMONSTRATION (about 2 minutes)
+1. Introduce the project: This local prototype classifies and compares municipal service descriptions for five municipalities.
+2. Enter Gostivar, Tax payment, and Pay municipal property tax online using a debit card. Say: the model predicts Tax and Online. It uses TF-IDF and Multinomial Naive Bayes. This is a prediction, not proof of availability.
+3. Clear the description and classify again. Say: validation rejects incomplete input; this is expected behavior, not a crash.
+4. Enter Centar, Synthetic case 14, Lexoni informacionin për afatet e tatimit të pronës. Show Tax / Information.
+5. Scroll to synthetic comparison and KPI table. Explain the same-data comparison: 29/36 regression, 6/12 newer synthetic cases for both labels, and 56/56 software checks. The original model and keyword baseline are retained for reproducibility.
+6. Scroll to the public catalogue. Explain: ten selected official listings have source links, but no actual transactions were performed. This is not a municipal ranking.
+7. Finish: the software checks passed; classification errors remain and require human review. No citizen information is collected. AI assistance is disclosed in the report.

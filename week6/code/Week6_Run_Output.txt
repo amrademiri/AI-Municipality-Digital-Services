@@ -1,0 +1,8 @@
+Functional checks: 56/56 passed
+Prior multilingual defects corrected: 17/20
+Week 5 regression | keyword_baseline | 36 | 15 | 16 | 13
+Week 5 regression | original_ai | 36 | 16 | 18 | 15
+Week 5 regression | final_ai | 36 | 30 | 33 | 29
+Week 6 new | keyword_baseline | 12 | 3 | 3 | 2
+Week 6 new | original_ai | 12 | 4 | 5 | 4
+Week 6 new | final_ai | 12 | 7 | 11 | 6

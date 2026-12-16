@@ -1,0 +1,6 @@
+check,before,after,expected_after,status
+Wrong content type,200,400,400,PASS
+Root with query,404,200,200,PASS
+Public catalogue,404,200,200,PASS
+Missing KPI file,RemoteDisconnected,503,503,PASS
+Malformed KPI JSON,RemoteDisconnected,503,503,PASS

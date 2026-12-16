@@ -1,0 +1,145 @@
+dataset,case_id,language,municipality,service_name,description,topic_ref,level_ref,verification_status,method,predicted_topic,predicted_level,topic_correct,level_correct,joint_correct
+Week 5 regression,T01,English,Gostivar,Synthetic case 01,Settle local property charges through the electronic payment page and receive a receipt,Tax,Online,synthetic_unverified,keyword_baseline,Tax,Unknown,1,0,0
+Week 5 regression,T02,English,Tetovo,Synthetic case 02,Read instructions about municipal tax deadlines,Tax,Information,synthetic_unverified,keyword_baseline,Tax,Information,1,1,1
+Week 5 regression,T03,English,Centar,Synthetic case 03,Submit online a complaint about a leaking public water pipe,Reporting,Online,synthetic_unverified,keyword_baseline,Reporting,Online,1,1,1
+Week 5 regression,T04,English,Ohrid,Synthetic case 04,Download a PDF complaint form for damaged pavements,Reporting,Form,synthetic_unverified,keyword_baseline,Reporting,Form,1,1,1
+Week 5 regression,T05,English,Kumanovo,Synthetic case 05,View the urban zoning map for your neighborhood,Planning,Information,synthetic_unverified,keyword_baseline,Planning,Information,1,1,1
+Week 5 regression,T06,English,Gostivar,Synthetic case 06,File a building permit request digitally and get a tracking number,Planning,Online,synthetic_unverified,keyword_baseline,Planning,Unknown,1,0,0
+Week 5 regression,T07,English,Tetovo,Synthetic case 07,Download a certificate request template for printing,Administration,Form,synthetic_unverified,keyword_baseline,Administration,Form,1,1,1
+Week 5 regression,T08,English,Centar,Synthetic case 08,Read the office hours for municipal document requests,Administration,Information,synthetic_unverified,keyword_baseline,Administration,Information,1,1,1
+Week 5 regression,T09,English,Ohrid,Synthetic case 09,Register online for a public budget consultation,Participation,Online,synthetic_unverified,keyword_baseline,Participation,Online,1,1,1
+Week 5 regression,T10,English,Kumanovo,Synthetic case 10,Download the volunteer participation application form,Participation,Form,synthetic_unverified,keyword_baseline,Administration,Form,0,1,0
+Week 5 regression,T11,English,Gostivar,Synthetic case 11,Xylophone nebula quartz,Unknown,Unknown,synthetic_unverified,keyword_baseline,Unknown,Unknown,1,1,1
+Week 5 regression,T12,English,Tetovo,Synthetic case 12,Blue ribbon,Unknown,Unknown,synthetic_unverified,keyword_baseline,Unknown,Unknown,1,1,1
+Week 5 regression,T13,Albanian,Tetovo,Synthetic case 13,Paguani taksat lokale në portal dhe merrni dëftesën,Tax,Online,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T14,Albanian,Centar,Synthetic case 14,Lexoni informacionin për afatet e tatimit të pronës,Tax,Information,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T15,Albanian,Ohrid,Synthetic case 15,Dërgoni ankesën për ndriçimin e rrugës në internet dhe merrni konfirmim,Reporting,Online,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T16,Albanian,Kumanovo,Synthetic case 16,Shkarkoni formularin PDF për raportimin e një problemi me ujin,Reporting,Form,synthetic_unverified,keyword_baseline,Unknown,Form,0,1,0
+Week 5 regression,T17,Albanian,Gostivar,Synthetic case 17,Shikoni hartën e zonave të planit urbanistik,Planning,Information,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T18,Albanian,Tetovo,Synthetic case 18,Dorëzoni aplikimin për leje ndërtimi elektronikisht dhe merrni numrin e kërkesës,Planning,Online,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T19,Albanian,Centar,Synthetic case 19,Shkarkoni formularin për kërkesë dokumenti dhe printojeni,Administration,Form,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T20,Albanian,Ohrid,Synthetic case 20,Lexoni orarin e zyrës për certifikata,Administration,Information,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T21,Albanian,Kumanovo,Synthetic case 21,Regjistrohuni elektronikisht për konsultimin publik të buxhetit,Participation,Online,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T22,Albanian,Gostivar,Synthetic case 22,Shkarkoni formularin e pjesëmarrjes në takimin publik,Participation,Form,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T23,Albanian,Tetovo,Synthetic case 23,Flutur qiell yll,Unknown,Unknown,synthetic_unverified,keyword_baseline,Unknown,Unknown,1,1,1
+Week 5 regression,T24,Albanian,Centar,Synthetic case 24,Shikoni portalin,Unknown,Unknown,synthetic_unverified,keyword_baseline,Unknown,Unknown,1,1,1
+Week 5 regression,T25,Macedonian,Centar,Synthetic case 25,Платете локални такси преку портал и добијте сметка,Tax,Online,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T26,Macedonian,Ohrid,Synthetic case 26,Прочитајте информации за роковите за данок на имот,Tax,Information,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T27,Macedonian,Kumanovo,Synthetic case 27,Пријавете дефект на улично осветлување преку интернет и добијте потврда,Reporting,Online,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T28,Macedonian,Gostivar,Synthetic case 28,Преземете PDF формулар за пријавување проблем со вода,Reporting,Form,synthetic_unverified,keyword_baseline,Unknown,Form,0,1,0
+Week 5 regression,T29,Macedonian,Tetovo,Synthetic case 29,Погледнете карта на зоните од урбанистичкиот план,Planning,Information,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T30,Macedonian,Centar,Synthetic case 30,Поднесете апликација за градежна дозвола електронски и добијте број,Planning,Online,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T31,Macedonian,Ohrid,Synthetic case 31,Преземете образец за барање документ и испечатете го,Administration,Form,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T32,Macedonian,Kumanovo,Synthetic case 32,Прочитајте работно време на службата за потврди,Administration,Information,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T33,Macedonian,Gostivar,Synthetic case 33,Регистрирајте се електронски за јавна консултација за буџетот,Participation,Online,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T34,Macedonian,Tetovo,Synthetic case 34,Преземете формулар за учество на јавниот собир,Participation,Form,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 5 regression,T35,Macedonian,Centar,Synthetic case 35,Пеперутка небо ѕвезда,Unknown,Unknown,synthetic_unverified,keyword_baseline,Unknown,Unknown,1,1,1
+Week 5 regression,T36,Macedonian,Ohrid,Synthetic case 36,Погледнете портал,Unknown,Unknown,synthetic_unverified,keyword_baseline,Unknown,Unknown,1,1,1
+Week 5 regression,T01,English,Gostivar,Synthetic case 01,Settle local property charges through the electronic payment page and receive a receipt,Tax,Online,synthetic_unverified,original_ai,Tax,Online,1,1,1
+Week 5 regression,T02,English,Tetovo,Synthetic case 02,Read instructions about municipal tax deadlines,Tax,Information,synthetic_unverified,original_ai,Tax,Information,1,1,1
+Week 5 regression,T03,English,Centar,Synthetic case 03,Submit online a complaint about a leaking public water pipe,Reporting,Online,synthetic_unverified,original_ai,Reporting,Online,1,1,1
+Week 5 regression,T04,English,Ohrid,Synthetic case 04,Download a PDF complaint form for damaged pavements,Reporting,Form,synthetic_unverified,original_ai,Reporting,Form,1,1,1
+Week 5 regression,T05,English,Kumanovo,Synthetic case 05,View the urban zoning map for your neighborhood,Planning,Information,synthetic_unverified,original_ai,Planning,Information,1,1,1
+Week 5 regression,T06,English,Gostivar,Synthetic case 06,File a building permit request digitally and get a tracking number,Planning,Online,synthetic_unverified,original_ai,Planning,Online,1,1,1
+Week 5 regression,T07,English,Tetovo,Synthetic case 07,Download a certificate request template for printing,Administration,Form,synthetic_unverified,original_ai,Administration,Form,1,1,1
+Week 5 regression,T08,English,Centar,Synthetic case 08,Read the office hours for municipal document requests,Administration,Information,synthetic_unverified,original_ai,Administration,Form,1,0,0
+Week 5 regression,T09,English,Ohrid,Synthetic case 09,Register online for a public budget consultation,Participation,Online,synthetic_unverified,original_ai,Participation,Online,1,1,1
+Week 5 regression,T10,English,Kumanovo,Synthetic case 10,Download the volunteer participation application form,Participation,Form,synthetic_unverified,original_ai,Participation,Form,1,1,1
+Week 5 regression,T11,English,Gostivar,Synthetic case 11,Xylophone nebula quartz,Unknown,Unknown,synthetic_unverified,original_ai,Unknown,Unknown,1,1,1
+Week 5 regression,T12,English,Tetovo,Synthetic case 12,Blue ribbon,Unknown,Unknown,synthetic_unverified,original_ai,Unknown,Unknown,1,1,1
+Week 5 regression,T13,Albanian,Tetovo,Synthetic case 13,Paguani taksat lokale në portal dhe merrni dëftesën,Tax,Online,synthetic_unverified,original_ai,Unknown,Online,0,1,0
+Week 5 regression,T14,Albanian,Centar,Synthetic case 14,Lexoni informacionin për afatet e tatimit të pronës,Tax,Information,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T15,Albanian,Ohrid,Synthetic case 15,Dërgoni ankesën për ndriçimin e rrugës në internet dhe merrni konfirmim,Reporting,Online,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T16,Albanian,Kumanovo,Synthetic case 16,Shkarkoni formularin PDF për raportimin e një problemi me ujin,Reporting,Form,synthetic_unverified,original_ai,Unknown,Form,0,1,0
+Week 5 regression,T17,Albanian,Gostivar,Synthetic case 17,Shikoni hartën e zonave të planit urbanistik,Planning,Information,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T18,Albanian,Tetovo,Synthetic case 18,Dorëzoni aplikimin për leje ndërtimi elektronikisht dhe merrni numrin e kërkesës,Planning,Online,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T19,Albanian,Centar,Synthetic case 19,Shkarkoni formularin për kërkesë dokumenti dhe printojeni,Administration,Form,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T20,Albanian,Ohrid,Synthetic case 20,Lexoni orarin e zyrës për certifikata,Administration,Information,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T21,Albanian,Kumanovo,Synthetic case 21,Regjistrohuni elektronikisht për konsultimin publik të buxhetit,Participation,Online,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T22,Albanian,Gostivar,Synthetic case 22,Shkarkoni formularin e pjesëmarrjes në takimin publik,Participation,Form,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T23,Albanian,Tetovo,Synthetic case 23,Flutur qiell yll,Unknown,Unknown,synthetic_unverified,original_ai,Unknown,Unknown,1,1,1
+Week 5 regression,T24,Albanian,Centar,Synthetic case 24,Shikoni portalin,Unknown,Unknown,synthetic_unverified,original_ai,Unknown,Unknown,1,1,1
+Week 5 regression,T25,Macedonian,Centar,Synthetic case 25,Платете локални такси преку портал и добијте сметка,Tax,Online,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T26,Macedonian,Ohrid,Synthetic case 26,Прочитајте информации за роковите за данок на имот,Tax,Information,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T27,Macedonian,Kumanovo,Synthetic case 27,Пријавете дефект на улично осветлување преку интернет и добијте потврда,Reporting,Online,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T28,Macedonian,Gostivar,Synthetic case 28,Преземете PDF формулар за пријавување проблем со вода,Reporting,Form,synthetic_unverified,original_ai,Unknown,Form,0,1,0
+Week 5 regression,T29,Macedonian,Tetovo,Synthetic case 29,Погледнете карта на зоните од урбанистичкиот план,Planning,Information,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T30,Macedonian,Centar,Synthetic case 30,Поднесете апликација за градежна дозвола електронски и добијте број,Planning,Online,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T31,Macedonian,Ohrid,Synthetic case 31,Преземете образец за барање документ и испечатете го,Administration,Form,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T32,Macedonian,Kumanovo,Synthetic case 32,Прочитајте работно време на службата за потврди,Administration,Information,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T33,Macedonian,Gostivar,Synthetic case 33,Регистрирајте се електронски за јавна консултација за буџетот,Participation,Online,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T34,Macedonian,Tetovo,Synthetic case 34,Преземете формулар за учество на јавниот собир,Participation,Form,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 5 regression,T35,Macedonian,Centar,Synthetic case 35,Пеперутка небо ѕвезда,Unknown,Unknown,synthetic_unverified,original_ai,Unknown,Unknown,1,1,1
+Week 5 regression,T36,Macedonian,Ohrid,Synthetic case 36,Погледнете портал,Unknown,Unknown,synthetic_unverified,original_ai,Unknown,Unknown,1,1,1
+Week 5 regression,T01,English,Gostivar,Synthetic case 01,Settle local property charges through the electronic payment page and receive a receipt,Tax,Online,synthetic_unverified,final_ai,Tax,Online,1,1,1
+Week 5 regression,T02,English,Tetovo,Synthetic case 02,Read instructions about municipal tax deadlines,Tax,Information,synthetic_unverified,final_ai,Tax,Information,1,1,1
+Week 5 regression,T03,English,Centar,Synthetic case 03,Submit online a complaint about a leaking public water pipe,Reporting,Online,synthetic_unverified,final_ai,Reporting,Online,1,1,1
+Week 5 regression,T04,English,Ohrid,Synthetic case 04,Download a PDF complaint form for damaged pavements,Reporting,Form,synthetic_unverified,final_ai,Planning,Form,0,1,0
+Week 5 regression,T05,English,Kumanovo,Synthetic case 05,View the urban zoning map for your neighborhood,Planning,Information,synthetic_unverified,final_ai,Planning,Information,1,1,1
+Week 5 regression,T06,English,Gostivar,Synthetic case 06,File a building permit request digitally and get a tracking number,Planning,Online,synthetic_unverified,final_ai,Planning,Online,1,1,1
+Week 5 regression,T07,English,Tetovo,Synthetic case 07,Download a certificate request template for printing,Administration,Form,synthetic_unverified,final_ai,Administration,Form,1,1,1
+Week 5 regression,T08,English,Centar,Synthetic case 08,Read the office hours for municipal document requests,Administration,Information,synthetic_unverified,final_ai,Administration,Form,1,0,0
+Week 5 regression,T09,English,Ohrid,Synthetic case 09,Register online for a public budget consultation,Participation,Online,synthetic_unverified,final_ai,Participation,Online,1,1,1
+Week 5 regression,T10,English,Kumanovo,Synthetic case 10,Download the volunteer participation application form,Participation,Form,synthetic_unverified,final_ai,Participation,Form,1,1,1
+Week 5 regression,T11,English,Gostivar,Synthetic case 11,Xylophone nebula quartz,Unknown,Unknown,synthetic_unverified,final_ai,Unknown,Unknown,1,1,1
+Week 5 regression,T12,English,Tetovo,Synthetic case 12,Blue ribbon,Unknown,Unknown,synthetic_unverified,final_ai,Unknown,Unknown,1,1,1
+Week 5 regression,T13,Albanian,Tetovo,Synthetic case 13,Paguani taksat lokale në portal dhe merrni dëftesën,Tax,Online,synthetic_unverified,final_ai,Reporting,Online,0,1,0
+Week 5 regression,T14,Albanian,Centar,Synthetic case 14,Lexoni informacionin për afatet e tatimit të pronës,Tax,Information,synthetic_unverified,final_ai,Tax,Information,1,1,1
+Week 5 regression,T15,Albanian,Ohrid,Synthetic case 15,Dërgoni ankesën për ndriçimin e rrugës në internet dhe merrni konfirmim,Reporting,Online,synthetic_unverified,final_ai,Reporting,Online,1,1,1
+Week 5 regression,T16,Albanian,Kumanovo,Synthetic case 16,Shkarkoni formularin PDF për raportimin e një problemi me ujin,Reporting,Form,synthetic_unverified,final_ai,Participation,Form,0,1,0
+Week 5 regression,T17,Albanian,Gostivar,Synthetic case 17,Shikoni hartën e zonave të planit urbanistik,Planning,Information,synthetic_unverified,final_ai,Planning,Information,1,1,1
+Week 5 regression,T18,Albanian,Tetovo,Synthetic case 18,Dorëzoni aplikimin për leje ndërtimi elektronikisht dhe merrni numrin e kërkesës,Planning,Online,synthetic_unverified,final_ai,Planning,Online,1,1,1
+Week 5 regression,T19,Albanian,Centar,Synthetic case 19,Shkarkoni formularin për kërkesë dokumenti dhe printojeni,Administration,Form,synthetic_unverified,final_ai,Administration,Form,1,1,1
+Week 5 regression,T20,Albanian,Ohrid,Synthetic case 20,Lexoni orarin e zyrës për certifikata,Administration,Information,synthetic_unverified,final_ai,Administration,Information,1,1,1
+Week 5 regression,T21,Albanian,Kumanovo,Synthetic case 21,Regjistrohuni elektronikisht për konsultimin publik të buxhetit,Participation,Online,synthetic_unverified,final_ai,Participation,Online,1,1,1
+Week 5 regression,T22,Albanian,Gostivar,Synthetic case 22,Shkarkoni formularin e pjesëmarrjes në takimin publik,Participation,Form,synthetic_unverified,final_ai,Participation,Form,1,1,1
+Week 5 regression,T23,Albanian,Tetovo,Synthetic case 23,Flutur qiell yll,Unknown,Unknown,synthetic_unverified,final_ai,Unknown,Unknown,1,1,1
+Week 5 regression,T24,Albanian,Centar,Synthetic case 24,Shikoni portalin,Unknown,Unknown,synthetic_unverified,final_ai,Administration,Information,0,0,0
+Week 5 regression,T25,Macedonian,Centar,Synthetic case 25,Платете локални такси преку портал и добијте сметка,Tax,Online,synthetic_unverified,final_ai,Tax,Online,1,1,1
+Week 5 regression,T26,Macedonian,Ohrid,Synthetic case 26,Прочитајте информации за роковите за данок на имот,Tax,Information,synthetic_unverified,final_ai,Planning,Information,0,1,0
+Week 5 regression,T27,Macedonian,Kumanovo,Synthetic case 27,Пријавете дефект на улично осветлување преку интернет и добијте потврда,Reporting,Online,synthetic_unverified,final_ai,Reporting,Online,1,1,1
+Week 5 regression,T28,Macedonian,Gostivar,Synthetic case 28,Преземете PDF формулар за пријавување проблем со вода,Reporting,Form,synthetic_unverified,final_ai,Reporting,Form,1,1,1
+Week 5 regression,T29,Macedonian,Tetovo,Synthetic case 29,Погледнете карта на зоните од урбанистичкиот план,Planning,Information,synthetic_unverified,final_ai,Planning,Information,1,1,1
+Week 5 regression,T30,Macedonian,Centar,Synthetic case 30,Поднесете апликација за градежна дозвола електронски и добијте број,Planning,Online,synthetic_unverified,final_ai,Planning,Online,1,1,1
+Week 5 regression,T31,Macedonian,Ohrid,Synthetic case 31,Преземете образец за барање документ и испечатете го,Administration,Form,synthetic_unverified,final_ai,Administration,Form,1,1,1
+Week 5 regression,T32,Macedonian,Kumanovo,Synthetic case 32,Прочитајте работно време на службата за потврди,Administration,Information,synthetic_unverified,final_ai,Administration,Information,1,1,1
+Week 5 regression,T33,Macedonian,Gostivar,Synthetic case 33,Регистрирајте се електронски за јавна консултација за буџетот,Participation,Online,synthetic_unverified,final_ai,Participation,Online,1,1,1
+Week 5 regression,T34,Macedonian,Tetovo,Synthetic case 34,Преземете формулар за учество на јавниот собир,Participation,Form,synthetic_unverified,final_ai,Participation,Form,1,1,1
+Week 5 regression,T35,Macedonian,Centar,Synthetic case 35,Пеперутка небо ѕвезда,Unknown,Unknown,synthetic_unverified,final_ai,Unknown,Unknown,1,1,1
+Week 5 regression,T36,Macedonian,Ohrid,Synthetic case 36,Погледнете портал,Unknown,Unknown,synthetic_unverified,final_ai,Participation,Online,0,0,0
+Week 6 new,N01,English,Gostivar,Tax payment,Pay municipal property tax online using a debit card,Tax,Online,synthetic_unverified,keyword_baseline,Tax,Unknown,1,0,0
+Week 6 new,N02,English,Tetovo,Planning form,Download the application for a zoning certificate,Planning,Form,synthetic_unverified,keyword_baseline,Administration,Form,0,1,0
+Week 6 new,N03,English,Centar,Public input,Read the schedule for public consultation meetings,Participation,Information,synthetic_unverified,keyword_baseline,Participation,Information,1,1,1
+Week 6 new,N04,English,Ohrid,Unknown text,quasar nebula xylophone,Unknown,Unknown,synthetic_unverified,keyword_baseline,Unknown,Unknown,1,1,1
+Week 6 new,N05,Albanian,Kumanovo,Tatimi,Paguaj tatimin e pronës online me kartelë,Tax,Online,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 6 new,N06,Albanian,Gostivar,Ankesa,Shkarko formularin për ankesë rreth rrugës së dëmtuar,Reporting,Form,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 6 new,N07,Albanian,Tetovo,Urbanizmi,Lexo informacionin për planin urbanistik,Planning,Information,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 6 new,N08,Albanian,Centar,Certifikata,Kërko një certifikatë përmes portalit dhe merr konfirmim,Administration,Online,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 6 new,N09,Macedonian,Ohrid,Данок,Платете данок на имот преку интернет,Tax,Online,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 6 new,N10,Macedonian,Kumanovo,Пријава,Преземете формулар за пријава на оштетен тротоар,Reporting,Form,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 6 new,N11,Macedonian,Gostivar,Урбанизам,Прочитајте информации за урбанистички план,Planning,Information,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 6 new,N12,Macedonian,Tetovo,Учество,Прочитајте го распоредот за јавна расправа,Participation,Information,synthetic_unverified,keyword_baseline,Unknown,Unknown,0,0,0
+Week 6 new,N01,English,Gostivar,Tax payment,Pay municipal property tax online using a debit card,Tax,Online,synthetic_unverified,original_ai,Tax,Online,1,1,1
+Week 6 new,N02,English,Tetovo,Planning form,Download the application for a zoning certificate,Planning,Form,synthetic_unverified,original_ai,Administration,Form,0,1,0
+Week 6 new,N03,English,Centar,Public input,Read the schedule for public consultation meetings,Participation,Information,synthetic_unverified,original_ai,Participation,Information,1,1,1
+Week 6 new,N04,English,Ohrid,Unknown text,quasar nebula xylophone,Unknown,Unknown,synthetic_unverified,original_ai,Unknown,Unknown,1,1,1
+Week 6 new,N05,Albanian,Kumanovo,Tatimi,Paguaj tatimin e pronës online me kartelë,Tax,Online,synthetic_unverified,original_ai,Tax,Online,1,1,1
+Week 6 new,N06,Albanian,Gostivar,Ankesa,Shkarko formularin për ankesë rreth rrugës së dëmtuar,Reporting,Form,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 6 new,N07,Albanian,Tetovo,Urbanizmi,Lexo informacionin për planin urbanistik,Planning,Information,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 6 new,N08,Albanian,Centar,Certifikata,Kërko një certifikatë përmes portalit dhe merr konfirmim,Administration,Online,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 6 new,N09,Macedonian,Ohrid,Данок,Платете данок на имот преку интернет,Tax,Online,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 6 new,N10,Macedonian,Kumanovo,Пријава,Преземете формулар за пријава на оштетен тротоар,Reporting,Form,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 6 new,N11,Macedonian,Gostivar,Урбанизам,Прочитајте информации за урбанистички план,Planning,Information,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 6 new,N12,Macedonian,Tetovo,Учество,Прочитајте го распоредот за јавна расправа,Participation,Information,synthetic_unverified,original_ai,Unknown,Unknown,0,0,0
+Week 6 new,N01,English,Gostivar,Tax payment,Pay municipal property tax online using a debit card,Tax,Online,synthetic_unverified,final_ai,Tax,Online,1,1,1
+Week 6 new,N02,English,Tetovo,Planning form,Download the application for a zoning certificate,Planning,Form,synthetic_unverified,final_ai,Administration,Form,0,1,0
+Week 6 new,N03,English,Centar,Public input,Read the schedule for public consultation meetings,Participation,Information,synthetic_unverified,final_ai,Participation,Information,1,1,1
+Week 6 new,N04,English,Ohrid,Unknown text,quasar nebula xylophone,Unknown,Unknown,synthetic_unverified,final_ai,Unknown,Unknown,1,1,1
+Week 6 new,N05,Albanian,Kumanovo,Tatimi,Paguaj tatimin e pronës online me kartelë,Tax,Online,synthetic_unverified,final_ai,Tax,Online,1,1,1
+Week 6 new,N06,Albanian,Gostivar,Ankesa,Shkarko formularin për ankesë rreth rrugës së dëmtuar,Reporting,Form,synthetic_unverified,final_ai,Participation,Form,0,1,0
+Week 6 new,N07,Albanian,Tetovo,Urbanizmi,Lexo informacionin për planin urbanistik,Planning,Information,synthetic_unverified,final_ai,Planning,Information,1,1,1
+Week 6 new,N08,Albanian,Centar,Certifikata,Kërko një certifikatë përmes portalit dhe merr konfirmim,Administration,Online,synthetic_unverified,final_ai,Tax,Online,0,1,0
+Week 6 new,N09,Macedonian,Ohrid,Данок,Платете данок на имот преку интернет,Tax,Online,synthetic_unverified,final_ai,Participation,Online,0,1,0
+Week 6 new,N10,Macedonian,Kumanovo,Пријава,Преземете формулар за пријава на оштетен тротоар,Reporting,Form,synthetic_unverified,final_ai,Participation,Form,0,1,0
+Week 6 new,N11,Macedonian,Gostivar,Урбанизам,Прочитајте информации за урбанистички план,Planning,Information,synthetic_unverified,final_ai,Planning,Information,1,1,1
+Week 6 new,N12,Macedonian,Tetovo,Учество,Прочитајте го распоредот за јавна расправа,Participation,Information,synthetic_unverified,final_ai,Participation,Online,1,0,0
