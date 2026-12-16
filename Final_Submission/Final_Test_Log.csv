@@ -1,0 +1,57 @@
+test,expected,actual,status
+No exact training/test overlap,0,0,PASS
+No exact regression/new overlap,0,0,PASS
+Distinct new cases,12,12,PASS
+Browser HTML served,True,True,PASS
+HTTP/direct parity N01,True,True,PASS
+HTTP/direct parity N02,True,True,PASS
+HTTP/direct parity N03,True,True,PASS
+HTTP/direct parity N04,True,True,PASS
+HTTP/direct parity N05,True,True,PASS
+HTTP/direct parity N06,True,True,PASS
+HTTP/direct parity N07,True,True,PASS
+HTTP/direct parity N08,True,True,PASS
+HTTP/direct parity N09,True,True,PASS
+HTTP/direct parity N10,True,True,PASS
+HTTP/direct parity N11,True,True,PASS
+HTTP/direct parity N12,True,True,PASS
+Valid HTTP classification,200,200,PASS
+Review flag,True,True,PASS
+Unverified status,synthetic_unverified,synthetic_unverified,PASS
+Blank description,400,400,PASS
+Blank name,400,400,PASS
+Unknown municipality,400,400,PASS
+Numeric only,400,400,PASS
+Overlength,400,400,PASS
+Non-text,400,400,PASS
+Malformed JSON,400,400,PASS
+Oversized body,400,400,PASS
+Unknown route,404,404,PASS
+Batch total,36,36,PASS
+Report total,36,36,PASS
+All rows flagged for review,36,36,PASS
+Batch/report counts equal,True,True,PASS
+KPI endpoint,200,200,PASS
+Duplicate excluded,1,1,PASS
+Empty share N/A,True,True,PASS
+Invalid record rejected,1,1,PASS
+Unknown words flagged,Unknown,Unknown,PASS
+Catalogue HTTP status,200,200,PASS
+Catalogue record count,10,10,PASS
+Catalogue covers five cities,"{'Tetovo', 'Kumanovo', 'Gostivar', 'Ohrid', 'Centar'}","{'Tetovo', 'Kumanovo', 'Gostivar', 'Ohrid', 'Centar'}",PASS
+Catalogue transaction status not tested,True,True,PASS
+Catalogue source links HTTPS,True,True,PASS
+Catalogue review flag,True,True,PASS
+Catalogue separate from demo,36,36,PASS
+Query string route,200,200,PASS
+Wrong content type,400,400,PASS
+JSON array rejected,400,400,PASS
+JSON null rejected,400,400,PASS
+Wrong POST route,404,404,PASS
+Non-record rejected,1,1,PASS
+Normalized duplicate excluded,1,1,PASS
+Missing KPI graceful response,503,503,PASS
+Malformed KPI graceful response,503,503,PASS
+Restored KPI endpoint,200,200,PASS
+Exact name limit accepted,200,200,PASS
+Name over limit rejected,400,400,PASS
